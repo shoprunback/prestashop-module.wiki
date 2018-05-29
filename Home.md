@@ -6,7 +6,7 @@ Client: One of the admin's customers
 
 # External libraries
 
-Uses ShopRunBack's PHP library. It uses its classes by inheritance. 
+Use the ShopRunBack's PHP library. It uses its classes by inheritance. 
 
 # On installation
 
@@ -68,7 +68,7 @@ A synchronized element shows its last synchronization's date and has an external
 
 ## Returns
 
-The returns are the return demand made by the clients. 
+The returns are the return request made by the clients. 
 
 The link to create them is in the order's details. When a client clicks on it, a warning is displayed to tell him he will be redirected to the ShopRunBack's website to fill its return demand. He can refuse or accept to be redirected. The shipback is then created by an asynchronous query (we need the shipback's public URL to redirect the client, and to have it, we need the shipback to be created), and we redirect the client to the appropriate ShopRunBack's web form. 
 
