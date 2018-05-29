@@ -1,6 +1,7 @@
 ShopRunBack's module
 
 Admin: The possessor of the PrestaShop's site
+
 Client: One of the admin's customers
 
 # External libraries
