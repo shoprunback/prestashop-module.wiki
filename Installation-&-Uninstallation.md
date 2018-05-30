@@ -1,11 +1,5 @@
 # ShopRunBack's PrestaShop module
 
-### Legend
-
-Admin: The possessor of the PrestaShop's site
-
-Client: One of the admin's customers
-
 # On installation
 
 3 tables are created on the admin's server (all preceded by the admin's PrestaShop's _DB_PREFIX_): 
