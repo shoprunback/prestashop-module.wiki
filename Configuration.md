@@ -8,4 +8,4 @@ If it is not set, a link redirecting the admin to the ShopRunBack's dashboard is
 
 If it is set, the admin can now export the last 100 logs of the module and switch its environment (by default, the environment is Sandbox). 
 
-If the admin switches environment or changes its token, the 3 ShopRunBack's tables are reset. 
+If the admin switches environment or changes its token, the [3 ShopRunBack's tables](https://github.com/shoprunback/prestashop-module/wiki/Installation-&-Uninstallation) are reset. 
