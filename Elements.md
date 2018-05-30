@@ -14,6 +14,8 @@ Those products must be synchronized by the admin. Synchronizing an Element means
 
 When an element is synchronized, its nested elements are also synchronized just before synchronizing the parent element. (ex: when synchronizing a product, its brand is synchronized, then the product itself is synchronized)
 
+To see which elements have automatic synchronizations, please read the [Hooks](https://github.com/shoprunback/prestashop-module/wiki/Hooks) section.
+
 ## Synchronizable elements
 
 The Brands, Products and Orders can be synchronized at any time by the admin. To be recognized, they have a reference used to be identified in both databases. 
