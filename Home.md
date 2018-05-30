@@ -1,4 +1,4 @@
-ShopRunBack's module
+# ShopRunBack's PrestaShop module
 
 Admin: The possessor of the PrestaShop's site
 
