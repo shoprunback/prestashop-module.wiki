@@ -1,4 +1,4 @@
-[Home](https://github.com/shoprunback/prestashop-module/wiki/Configuration)
+[Home](https://github.com/shoprunback/prestashop-module/wiki/Home)
 
 [Installation & Uninstallation](https://github.com/shoprunback/prestashop-module/wiki/Installation-&-Uninstallation)
 
