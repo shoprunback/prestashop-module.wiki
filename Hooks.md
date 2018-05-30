@@ -8,7 +8,9 @@ The hooks are code portions the module registers in the PrestaShop site. They ar
 
 When a product is created, updated or deleted, it is synchronized. 
 
-When a product is duplicated, the new one is saved with a new reference on the PrestaShop's database and is then synchronized (to avoid having products with the same reference, which must be unique on ShopRunBack's database).
+If a product that has been ordered at least once is being deleted, it will not be deleted on ShopRunBack's database and the admin will receive a [notification](https://github.com/shoprunback/prestashop-module/wiki/Logs-&-Notifications) about it. 
+
+When a product or a brand is duplicated or has the same reference or name as another, the linking reference of both products/brands will be their ID on PrestaShop's database (to avoid having products/brands with the same reference, which must be unique on ShopRunBack's database).
 
 ## Orders' hooks
 
