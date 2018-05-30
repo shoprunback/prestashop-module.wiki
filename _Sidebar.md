@@ -14,8 +14,8 @@
 
 ### Legend
 
-Admin: The possessor of the PrestaShop's site
+**Admin**: The possessor of the PrestaShop's site
 
-Client: One of the admin's customers
+**Client**: One of the admin's customers
 
-Linking reference: The attribute used to link an element on Prestashop's database to its equivalent on ShopRunBack's database
+**Linking reference**: The attribute used to link an element on Prestashop's database to its equivalent on ShopRunBack's database
