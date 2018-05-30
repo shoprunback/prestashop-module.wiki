@@ -1,5 +1,7 @@
 # ShopRunBack's PrestaShop module
 
+### Legend
+
 Admin: The possessor of the PrestaShop's site
 
 Client: One of the admin's customers
