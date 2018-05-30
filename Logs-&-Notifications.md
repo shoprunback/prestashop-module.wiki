@@ -1,8 +1,4 @@
-### Legend
-
-Admin: The possessor of the PrestaShop's site
-
-Client: One of the admin's customers
+# ShopRunBack's PrestaShop module
 
 # Logs
 
