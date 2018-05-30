@@ -1,11 +1,5 @@
 # ShopRunBack's PrestaShop module
 
-### Legend
-
-Admin: The possessor of the PrestaShop's site
-
-Client: One of the admin's customers
-
 # Hooks
 
 The hooks are code portions the module registers in the PrestaShop site. They are meant to be called at precise events to add an action, like for example for this module synchronizing a product when it has been updated by the admin.
