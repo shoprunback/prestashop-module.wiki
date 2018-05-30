@@ -1,5 +1,7 @@
 # ShopRunBack's PrestaShop module
 
-# External libraries
+This module helps you managing your products, brands, orders and return demands directly on your PrestaShop back-office and allow your customers to directly create their return demand on your website.
+
+## External libraries
 
 Use the ShopRunBack's PHP library. It uses its classes by inheritance. 
