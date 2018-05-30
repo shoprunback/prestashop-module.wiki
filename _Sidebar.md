@@ -9,3 +9,12 @@
 [Hooks](https://github.com/shoprunback/prestashop-module/wiki/Hooks)
 
 [Logs & Notifications](https://github.com/shoprunback/prestashop-module/wiki/Logs-&-Notifications)
+
+##
+
+### Legend
+
+Admin: The possessor of the PrestaShop's site
+
+Client: One of the admin's customers
+
