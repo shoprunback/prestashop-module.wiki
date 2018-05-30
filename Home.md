@@ -58,7 +58,11 @@ When an element is synchronized, its nested elements are also synchronized just 
 
 ## Synchronizable elements
 
-The Brands, Products and Orders can be synchronized at any time by the admin. 
+The Brands, Products and Orders can be synchronized at any time by the admin. To be recognized, they have a reference used to be identified in both databases. 
+
+* **Brand** uses its name with "-" instead of spaces as linking reference. 
+* **Product** uses as linking reference its own attribute reference with "-" instead of spaces as reference if it is set and unique. If it is not set, it uses its name with "-" instead of spaces. If the one chosen isn't unique, then the reference will be the product's ID on PrestaShop's database. 
+* **Order** uses its order number as linking reference.
 
 The admin can synchronize them one by one, or all at once, or all the not synchronized yet at once.
 
@@ -91,10 +95,6 @@ When a product is duplicated, the new one is saved with a new reference on the P
 When an order is created or updated, it is synchronized.
 
 ## Display hooks
-
-### Admin hooks
-
-### Front hooks
 
 A section is added to the order details. It displays a link to create a return demand on ShopRunBack's website. If a return demand has already been created for this order, the link simply redirects the client to his return demand on ShopRunBack's website.
 
