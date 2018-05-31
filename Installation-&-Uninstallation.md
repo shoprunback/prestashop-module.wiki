@@ -12,8 +12,6 @@ To run queries faster in the `shoprunback_mapper`, we create an index using the 
 A tab is added in PrestaShop's menu. 
 This tab navigates to the **ShopRunBack's page** containing 5 tabs: 1 for each element the admin can manage and 1 for the module's configuration. 
 
-When the client is on the modules management and clicks on "Configure" on the ShopRunBack's module, he is redirected to the ShopRunBack's page's configuration tab.
-
 By security, the admin's ShopRunBack's API token is deleted and the environment is set to the sandbox to avoid editing the admin's data directly. 
 
 The admin's token is registered in the PrestaShop's Configuration table.
