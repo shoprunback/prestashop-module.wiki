@@ -1,6 +1,6 @@
-When the client is on the modules management page and clicks on the "Configure" button for the ShopRunBack's module, he is redirected to the ShopRunBack's page's configuration tab.
-
 # ShopRunBack's PrestaShop module
+
+When the client is on the modules management page and clicks on the "Configure" button for the ShopRunBack's module, he is redirected to the ShopRunBack's page's configuration tab.
 
 # Configuration tab
 
