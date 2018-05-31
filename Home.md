@@ -4,4 +4,4 @@ This module helps you managing your products, brands, orders and return demands 
 
 ## External libraries
 
-It uses the ShopRunBack's PHP library by inheritance of its classes. 
+It uses the [ShopRunBack's PHP library](https://shoprunback.github.io/documentation/php.html), and uses its classes by inheritance. 
