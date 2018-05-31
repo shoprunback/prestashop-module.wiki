@@ -7,7 +7,7 @@
 * `shoprunback_notification`: Logs error messages we cannot display directly to the admin, so we can display them on the **ShopRunBack's page**.
 * `shoprunback_shipbacks`: Represents the return demands' asked by the clients. 
 
-An index is created for the `shoprunback_mapper` table using the `id_item` and the `type`.
+To run queries faster in the `shoprunback_mapper`, we create an index using the `id_item` and the `type`.
 
 A tab is added in PrestaShop's menu. 
 This tab navigates to the **ShopRunBack's page** containing 5 tabs: 1 for each element the admin can manage and 1 for the module's configuration. 
