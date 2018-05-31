@@ -36,6 +36,4 @@ The returns are the return request made by the clients.
 
 The link to create them is in the order's details on the front-office. When a client clicks on it, a warning is displayed to tell him he will be redirected to the ShopRunBack's website to fill its return demand. He can refuse or accept to be redirected. The shipback is then created by an asynchronous query (we need the shipback's ID to redirect the client, and to have it, we need the shipback to be created), and we redirect the client to the ShopRunBack's web form. 
 
-The returns can only be edited by the module itself, not the admin. It is done thanks to a webhook system. 
-
-The webhook's URL is automatically set in the admin's ShopRunBack's account when the admin sets his token in the module's Configuration page. 
+The returns can only be edited by the module itself, not the admin. It is done thanks to a webhook system. *[How is the webhook set?](https://github.com/shoprunback/prestashop-module/wiki/Configuration#configuration-tab)*
