@@ -1,14 +1,14 @@
-[Home](https://github.com/shoprunback/prestashop-module/wiki/Home)
+[1. Home](https://github.com/shoprunback/prestashop-module/wiki/Home)
 
-[Installation & Uninstallation](https://github.com/shoprunback/prestashop-module/wiki/Installation-&-Uninstallation)
+[2. Installation & Uninstallation](https://github.com/shoprunback/prestashop-module/wiki/Installation-&-Uninstallation)
 
-[Configuration](https://github.com/shoprunback/prestashop-module/wiki/Configuration)
+[3. Configuration](https://github.com/shoprunback/prestashop-module/wiki/Configuration)
 
-[Elements](https://github.com/shoprunback/prestashop-module/wiki/Elements)
+[4. Elements](https://github.com/shoprunback/prestashop-module/wiki/Elements)
 
-[Hooks](https://github.com/shoprunback/prestashop-module/wiki/Hooks)
+[5. Hooks](https://github.com/shoprunback/prestashop-module/wiki/Hooks)
 
-[Logs & Notifications](https://github.com/shoprunback/prestashop-module/wiki/Logs-&-Notifications)
+[6. Logs & Notifications](https://github.com/shoprunback/prestashop-module/wiki/Logs-&-Notifications)
 
 ##
 
