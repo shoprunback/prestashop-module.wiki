@@ -4,7 +4,7 @@ When the client is on the modules management page and clicks on the "Configure" 
 
 # Configuration tab
 
-The admin can set his ShopRunBack's API token. On set, it does an API call to set the [webhook](https://github.com/shoprunback/prestashop-module/wiki/Elements#returns) URL to the admin's ShopRunBack's account in order to manage the returns' changes from ShopRunBack.
+The admin can set his ShopRunBack's API token. On set, it does an API call to set the [webhook](https://github.com/shoprunback/prestashop-module/wiki/Elements#returns) URL to the admin's ShopRunBack's account in order to manage the [returns](https://github.com/shoprunback/prestashop-module/wiki/Elements#returns)' changes from ShopRunBack.
 
 If it is not set, a link redirecting the admin to the ShopRunBack's dashboard is displayed. 
 
